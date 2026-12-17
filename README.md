@@ -1,4 +1,4 @@
-<a href="https://hoyezkillian.github.io"><img src="assets/header.svg" width="100%" alt="Killian Hoyez · BTS SIO option SISR · administration systèmes et réseaux" /></a>
+<a href="https://hoyezkillian.github.io"><img src="assets/header.svg" width="100%" alt="Killian Hoyez · BTS SIO option SLAM · dev et réseau" /></a>
 
 <img src="assets/t-projets.svg" width="100%" alt="Projets" />
 
@@ -10,4 +10,4 @@
 
 <img src="assets/t-stats.svg" width="100%" alt="Stats" />
 
-<p align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=hoyezkillian&show_icons=true&hide_rank=true&bg_color=0d0d0d&border_color=262626&title_color=f5f5f5&text_color=a3a3a3&icon_color=4ade80&border_radius=14&card_width=424" alt="stats GitHub" />&nbsp;<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoyezkillian&layout=compact&bg_color=0d0d0d&border_color=262626&title_color=f5f5f5&text_color=a3a3a3&border_radius=14&card_width=424" alt="langages" /></p>
+<p align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=hoyezkillian&show_icons=true&hide_rank=true&bg_color=0d0d0d&border_color=262626&title_color=f5f5f5&text_color=a3a3a3&icon_color=bdbdbd&border_radius=14&card_width=424" alt="stats GitHub" />&nbsp;<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hoyezkillian&layout=compact&bg_color=0d0d0d&border_color=262626&title_color=f5f5f5&text_color=a3a3a3&border_radius=14&card_width=424" alt="langages" /></p>
