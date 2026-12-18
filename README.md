@@ -6,7 +6,7 @@
 
 <img src="assets/t-competences.svg" width="100%" alt="Compétences" />
 
-<img src="assets/skills.svg" width="100%" alt="Windows, Ubuntu, Debian, Mint, Kali, Proxmox, VirtualBox, Docker, Tailscale, Cloudflare, Cisco, Wireshark, Apache, PowerShell, Bash, Python, Rust, PHP, JavaScript, HTML, CSS, htmx, MariaDB, SQLite, Git, GitHub, Copilot, Claude Code, Markdown, Lighthouse" />
+<img src="assets/skills.svg" width="100%" alt="Windows, Ubuntu, Debian, Mint, Kali, Proxmox, VirtualBox, Tailscale, Cisco, Wireshark, Apache, PowerShell, Bash, Python, PHP, JavaScript, HTML, CSS, MariaDB, SQLite, Git, GitHub, Copilot, Claude Code" />
 
 <img src="assets/t-stats.svg" width="100%" alt="Stats" />
 
